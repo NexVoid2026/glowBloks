@@ -1,0 +1,17 @@
+{
+	"schemaVersion": 1,
+	"id": "glowblocks",
+	"version": "${version}",
+	"name": "Glow Blocks",
+	"description": "Choisis des blocs : ils brillent (glowing) à travers les murs quand c'est activé.",
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": { "client": [ "com.glowblocks.GlowBlocks" ] },
+	"mixins": [ { "config": "glowblocks.mixins.json", "environment": "client" } ],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": ">=26.1 <26.5",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

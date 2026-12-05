@@ -1,0 +1,13 @@
+{
+	"glowblocks.button": "Glow Blocks",
+	"glowblocks.title": "Glow Blocks",
+	"glowblocks.enabled": "Glow: %s",
+	"glowblocks.on": "ON",
+	"glowblocks.off": "OFF",
+	"glowblocks.radius": "Radius: %s",
+	"glowblocks.color": "Color: %s",
+	"glowblocks.search": "Search a block...",
+	"glowblocks.reset": "Reset",
+	"glowblocks.done": "Done",
+	"glowblocks.selected": "Selected"
+}
